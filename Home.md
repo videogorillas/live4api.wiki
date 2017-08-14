@@ -17,7 +17,9 @@
 3. `grunt`
 4. `git commit`
 5. `mvn release:prepare`
+
 5.1. Agree with questions
+
 6. `git push`
 7. `npm login`
 8. `npm publish`
